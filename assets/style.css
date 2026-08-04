@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url(root.css);
+
+body {
+    background-color: var(--bg-color) !important;
+    font-family: var(--font-family) !important;
+}
+
+.container {
+    max-width: 922px !important;
+}
+
+.h1 {
+    font-size: var(--text-5xl) !important;
+    margin-top: 58px !important;
+    margin-bottom: 0 !important;
+}
+
+.accordion {
+    gap: 8px;
+    max-width: 922px !important;
+    width: 100% !important;
+    padding: 0 !important;
+    border: transparent;
+    --bs-accordion-border-color: transparent !important;
+    --bs-accordion-bg: transparent !important;
+    margin-top: 26px !important;
+}
+
+.accordion-body {
+    font-size: var(--text-lg);
+    background-color: #FFF03F !important;
+    padding: 21px 25px 19px 31px !important;
+    border: none !important;
+}
+
+.accordion-button {
+    font-size: var(--text-lg) !important;
+    background-color: #FFF03F !important;
+    color: #000000 !important;
+    padding: 23px 31px 24px 31px !important;
+}
+
+.accordion-button:focus {
+    box-shadow: none !important;
+}
+
+.accordion-item {
+    border: none !important;
+}
+
+@media (max-width:992px) {
+    section {
+        padding: 20px !important;
+    }
+}
+
+@media(max-width:768px) {
+    .accordion-button {
+        padding: 15px 31px 15px 17px !important;
+    }
+}
