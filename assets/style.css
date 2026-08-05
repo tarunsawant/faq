@@ -2,7 +2,7 @@
 @import url(root.css);
 
 body {
-    background-color: var(--bg-color) !important;
+    background-color: var(--colr-yellow) !important;
     font-family: var(--font-family) !important;
 }
 
@@ -15,7 +15,7 @@ body {
     margin-top: 58px !important;
     margin-bottom: 0 !important;
 }
-
+ 
 .accordion {
     gap: 8px;
     max-width: 922px !important;
@@ -29,14 +29,14 @@ body {
 
 .accordion-body {
     font-size: var(--text-lg);
-    background-color: #FFF03F !important;
+    background-color: var(--colr-lightyellow) !important;
     padding: 21px 25px 19px 31px !important;
     border: none !important;
 }
 
 .accordion-button {
     font-size: var(--text-lg) !important;
-    background-color: #FFF03F !important;
+    background-color: var(--colr-lightyellow) !important;
     color: #000000 !important;
     padding: 23px 31px 24px 31px !important;
 }

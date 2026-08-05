@@ -1,7 +1,8 @@
 :root {
     --text-5xl: 48px;
-    --bg-color: #F6E300;
-    --font-family: "Poppins", sans-serif;
     --text-lg: 18px;
-    --light-yellow: #FFF03F;
+    /* --colr-yellow */
+    --colr-yellow: #F6E300;
+    --font-family: "Poppins", sans-serif;
+    --colr-lightyellow: #FFF03F;
 }
